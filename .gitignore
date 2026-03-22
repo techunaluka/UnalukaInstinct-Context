@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+
+# Environment
+.env
+.env.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temp
+*.tmp
+*.log
+
+# NOTE: Excel files are in excels/ but are TOO LARGE for GitHub (307MB)
+# Sebas should get them from the shared drive or copy from C:\DevUnaluka\Excels procesos\
+# Uncomment the line below to track them (requires Git LFS):
+# excels/**/*.xlsx
+excels/

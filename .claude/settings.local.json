@@ -1,0 +1,7 @@
+{
+  "enableAllProjectMcpServers": true,
+  "enabledMcpjsonServers": [
+    "NocoDB Base - Unaluka Flow",
+    "github"
+  ]
+}
